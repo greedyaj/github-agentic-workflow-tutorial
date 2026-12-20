@@ -47,7 +47,7 @@ safe-outputs:
    report the blocked work with `report_incomplete`; do not invent content.
 5. Edit only `site/content/github-info.md`. Review the changes for accuracy,
    working source URLs, concise wording, and compliance with Mona's notes.
-6. Use the configured `create-pull-request` safe output to open one pull request
-   for Mona to review. Summarize the changes and list their sources in the PR
+6. Use the configured `create-pull-request` safe output to open one pull request for Mona to review.
+   Summarize the changes and list their sources in the PR
    body, explicitly noting that Mona should review before publication.
    Never push directly to main, merge the PR, or publish the site.
